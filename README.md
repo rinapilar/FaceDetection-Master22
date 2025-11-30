@@ -12,6 +12,7 @@ ttttThis is a module for face detection with convolutional neural networks (CNNs
     
     1. TensorFlow
     2. OpenCV for Python
+    3. csharp
 
 **Network topology**
 
